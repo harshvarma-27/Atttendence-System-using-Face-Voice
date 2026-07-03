@@ -84,7 +84,28 @@ The system ensures:
 * Scalable for classrooms and organizations
 
 ---
+## System Architecture
 
+```text
+User
+  │
+  ▼
+Webcam Input ─────► Face Recognition Module
+  │
+  ▼
+Microphone Input ─► Voice Verification Module
+  │
+  ▼
+Dual Authentication Engine
+  │
+  ▼
+Attendance Management System
+  │
+  ▼
+Database Storage
+```
+
+The attendance is recorded only when both biometric verifications are successful.
 ## Tech Stack
 
 ### Frontend
@@ -128,7 +149,13 @@ python main.py
 ```
 
 ---
+## Use Cases
 
+- Educational Institutions
+- Corporate Attendance Management
+- Training Centers
+- Examination Verification Systems
+- Secure Access Control Applications
 ## Expected Output
 
 * Recognizes user face via webcam
@@ -137,7 +164,15 @@ python main.py
 * Stores records in database
 
 ---
+## Skills Demonstrated
 
+- Computer Vision
+- Biometric Authentication
+- Face Recognition
+- Audio Processing
+- Python Development
+- Database Management
+- Machine Learning Fundamentals
 ## Future Enhancements
 
 * Mobile application integration
